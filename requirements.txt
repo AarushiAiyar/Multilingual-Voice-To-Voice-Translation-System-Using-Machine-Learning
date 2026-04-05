@@ -1,0 +1,15 @@
+numpy
+sounddevice
+soundfile
+faster-whisper
+sentencepiece
+torch==2.1.2
+torchaudio==2.1.2
+pyttsx3
+transformers>=4.33.0
+git+https://github.com/myshell-ai/MeloTTS.git
+git+https://github.com/huggingface/parler-tts.git
+streamlit
+nltk
+mecab-python3>=1.0.10
+unidic-lite
